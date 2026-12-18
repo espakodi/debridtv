@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<addons>
+<addon id="repository.debridtv" name="DebridTV Repository" version="1.0.0" provider-name="RubénSDFA1laberot">
+    <extension point="xbmc.addon.repository" name="DebridTV Repository">
+        <dir>
+            <info compressed="false">https://fullstackcurso.github.io/debridtv/addons.xml</info>
+            <checksum>https://fullstackcurso.github.io/debridtv/addons.xml.md5</checksum>
+            <datadir zip="true">https://fullstackcurso.github.io/debridtv/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="es">Repositorio de DebridTV</summary>
+        <description lang="es">Repositorio oficial para instalar y actualizar el addon DebridTV.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="plugin.video.debridtv" name="DebridTV" version="1.2.0" provider-name="RubénSDFA1laberot">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.requests"/>
+    <import addon="inputstream.adaptive" optional="true"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.main">
+      <item library="context_buscar_debridtv.py">
+        <label>Buscar en DebridTV</label>
+        <!-- Viene apagado de serie: sin abrir los ajustes Kodi devuelve vacío el valor, y el botón solo sale con un true explícito. -->
+        <visible>String.IsEqual(Addon.SettingStr(plugin.video.debridtv,ctx_buscar_global),true)+!String.StartsWith(Container.FolderPath,plugin://plugin.video.debridtv/)+!ListItem.IsParentFolder</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="es">Busca y reproduce con tu cuenta Debrid o, sin cuenta, por P2P</summary>
+    <description lang="es">Busca un título y reprodúcelo con tu cuenta Debrid (AllDebrid, Real-Debrid, TorBox, Premiumize, Offcloud) o, sin cuenta, por P2P. Fuentes con filtros, tu nube Debrid y descarga a disco. Nace de EspaTV como addon independiente.</description>
+    <disclaimer lang="es">Este es un software gratuito. Si te han cobrado por él, te han estafado.[CR][CR]El addon no aloja ni distribuye contenido: busca fuentes en índices públicos y reproduce las que tú eliges, o los enlaces y magnets que tú proporcionas, con la cuenta Debrid que tú has contratado o, sin cuenta, por P2P con un reproductor de torrents. Al ver por P2P, tu equipo también comparte con otros lo que estás viendo.[CR][CR]Debrid y P2P son tecnologías neutrales: úsalas con responsabilidad. Eres responsable del contenido al que accedes y de respetar la ley de tu país y los términos de tu servicio Debrid.</disclaimer>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+
+</addons>
