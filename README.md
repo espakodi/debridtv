@@ -4,7 +4,7 @@
 
 Repositorio y más información: https://fullstackcurso.github.io/debridtv/
 
-## Verificación de integridad DebridTV v1.2.0:
-- Tamaño:   591.644 bytes (577,78 KB)
-- SHA256: a1e05ef7699279cf961a395dac745c44964f1fd813c169b64fd12f417c798eb3
-- MD5: 678f1e33184ee56b77f837db5ecee218
+## Verificación de integridad DebridTV v1.3.0:
+- Tamaño:   674.262 bytes (658,46 KB)
+- SHA256: aeb20f8f71dd3fd715871c2e5131060d332b362491a969acbecd251096784d83
+- MD5: e9b2ee4a067e944af78d4f65a9503855
