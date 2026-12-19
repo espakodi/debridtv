@@ -4,7 +4,7 @@
 
 Repositorio y más información: https://espakodi.github.io/debridtv/
 
-## Verificación de integridad DebridTV v1.3.0:
-- Tamaño:   674.262 bytes (658,46 KB)
-- SHA256: aeb20f8f71dd3fd715871c2e5131060d332b362491a969acbecd251096784d83
-- MD5: e9b2ee4a067e944af78d4f65a9503855
+## Verificación de integridad DebridTV v1.4.0:
+- Tamaño:   675.712 bytes (659,88 KB)
+- SHA256: 51de3425371e64a795efd06accbba7e2b145b5c7f04e91f6345a2f70088eebfe
+- MD5: 85ef8cea9534365ffdc5b3299559f211
